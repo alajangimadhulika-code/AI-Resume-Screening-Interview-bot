@@ -1,0 +1,43 @@
+# Python virtual environment
+backend/.venv/
+.venv/
+**/__pycache__/
+**/*.pyc
+__pycache__/
+*.pyc
+
+# Local environment variables (extremely important)
+backend/.env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node modules and build output for frontend
+frontend/node_modules/
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# SQLite / SQL databases
+recruitment_bot.db
+*.db
+*.sqlite3
+
+# Chroma DB / Vector database folder
+chroma_db/
+
+# Uploaded files / resumes
+uploads/
+backend/uploads/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
